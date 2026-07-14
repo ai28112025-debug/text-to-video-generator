@@ -1,0 +1,16 @@
+# Outputs / generated videos
+outputs/
+*.mp4
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environment
+.env
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
